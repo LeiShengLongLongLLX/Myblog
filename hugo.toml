@@ -1,0 +1,17 @@
+baseURL = "/blog/"
+locale = "zh-CN"
+title = "Linxuan Lei"
+relativeURLs = false
+canonifyURLs = false
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  homeURL = "/"
+  homeURLEn = "/index-en.html"
+  description = "数字 IC、体系结构与 EDA 技术笔记"
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+    lineNos = false

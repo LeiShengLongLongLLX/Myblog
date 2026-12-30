@@ -1,0 +1,1 @@
+/* Reserved for small progressive enhancements. The blog stays readable without JavaScript. */

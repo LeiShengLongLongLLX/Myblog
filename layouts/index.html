@@ -1,0 +1,26 @@
+{{ define "main" }}
+<h1>技术博客</h1>
+<p>记录数字 IC、体系结构与 EDA 相关笔记。文章会按专题持续补充。</p>
+
+{{ range slice
+  (dict "path" "digital-ic" "title" "数字 IC")
+  (dict "path" "architecture" "title" "体系结构")
+  (dict "path" "eda" "title" "EDA")
+  (dict "path" "blog" "title" "随笔")
+}}
+{{ $title := .title }}
+{{ $section := $.Site.GetPage (printf "/%s" .path) }}
+{{ with $section }}
+<h2><a href="{{ .RelPermalink }}">{{ $title }}</a></h2>
+{{ with .Pages }}
+<ul class="post-list">
+{{ range . }}
+<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Date }} <span class="published">{{ .Format "2006-01-02" }}</span>{{ end }}</li>
+{{ end }}
+</ul>
+{{ else }}
+<p>暂无文章。</p>
+{{ end }}
+{{ end }}
+{{ end }}
+{{ end }}

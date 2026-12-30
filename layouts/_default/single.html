@@ -1,0 +1,10 @@
+{{ define "main" }}
+<article>
+<h1>{{ .Title }}</h1>
+<p class="published">
+{{ with .Date }}发布 {{ .Format "2006-01-02" }}{{ end }}
+{{ if .Draft }}（草稿）{{ end }}
+</p>
+{{ .Content }}
+</article>
+{{ end }}

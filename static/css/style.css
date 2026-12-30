@@ -1,0 +1,66 @@
+html {
+  font-family: verdana, "Microsoft YaHei", "微软雅黑", sans-serif;
+  font-size: 16px;
+  max-width: 900px;
+  padding-left: 2%;
+  padding-right: 3%;
+  margin: 0 auto;
+  background: #fff;
+  color: #000;
+}
+body { margin: 0; }
+a { color: inherit; }
+h1, h2, h3, h4, h5, h6 {
+  font-family: Consolas, "Courier New", monospace;
+}
+h1 { font-size: 1.75em; margin-bottom: 0.2em; }
+h2 { margin-top: 1.5em; }
+h2, h3, h4, h5, h6 { margin-bottom: 0; }
+.site_name {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 2em;
+  font-weight: bold;
+  margin-top: 0.6em;
+  margin-bottom: 0.2em;
+}
+.site_name a { text-decoration: none; }
+nav { margin-bottom: 1.2em; }
+.published { margin-top: 0.5em; font-size: smaller; color: #707070; }
+.post-list { padding-left: 1.2em; }
+.post-list .published { margin-left: 0.4em; }
+pre {
+  overflow-x: auto;
+}
+pre code {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 14px;
+  background: #000;
+  color: #eee;
+  border: 1px solid grey;
+  padding: 1ch 2%;
+  display: block;
+}
+code { font-family: Consolas, "Courier New", monospace; }
+img { max-width: 100%; height: auto; }
+blockquote {
+  border-left: 4px solid #999;
+  padding: 0.25rem;
+  margin: 1.5em auto;
+}
+aside, .note {
+  margin: 1.5em 0;
+  background: #d4d6ff;
+  border: 1px solid #999;
+  padding: 0.4em 0.8em;
+}
+table {
+  border-collapse: collapse;
+  margin: 2em 0;
+  border-top: 1px solid #999;
+  border-bottom: 1px solid #999;
+}
+th, td { padding: 0.6em; text-align: left; }
+thead { background: #ccc; }
+tbody tr:nth-child(odd) { background: #eee; }
+footer { border-top: 1px solid #999; margin-top: 2.5em; }
+footer p { font-size: smaller; color: #707070; }
